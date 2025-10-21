@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>𝐓𝐇𝐎𝐌𝐀𝐒 - PORTFOLIO</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html, body {
+      height: 100%;
+      font-family: 'Poppins', sans-serif;
+      color: #fff;
+      overflow: hidden;
+    }
+
+    video {
+      position: fixed;
+      top: 0;
+      left: 0;
+      min-width: 100%;
+      min-height: 100%;
+      object-fit: cover;
+      z-index: -2;
+    }
+
+    .overlay {
+      position: fixed;
+      top: 0; left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.6);
+      z-index: -1;
+    }
+
+    .container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+      padding: 60px 20px;
+      height: 100%;
+      overflow-y: auto;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 20px;
+      padding: 40px 30px;
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      text-align: center;
+      max-width: 800px;
+      width: 100%;
+      animation: fadeIn 1.5s ease forwards;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .profile-pic {
+      width: 140px;
+      height: 140px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid #fff;
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      font-size: 2.5em;
+      margin-bottom: 10px;
+    }
+
+    p {
+      font-size: 1.1em;
+      margin-bottom: 20px;
+      line-height: 1.6;
+    }
+
+    .info-box {
+      text-align: left;
+      margin-top: 25px;
+    }
+
+    .info-box h2 {
+      font-size: 1.5em;
+      margin-bottom: 10px;
+      border-bottom: 1px solid #fff;
+      padding-bottom: 5px;
+    }
+
+    .info-box ul {
+      list-style: none;
+      padding: 0;
+      line-height: 1.8;
+    }
+
+    .info-box ul li::before {
+      content: "› ";
+      color: #00c6ff;
+    }
+
+    .telegram-btn {
+      display: inline-block;
+      margin-top: 25px;
+      padding: 12px 25px;
+      background: linear-gradient(135deg, #00c6ff, #0072ff);
+      border: none;
+      border-radius: 50px;
+      color: white;
+      font-size: 1.1em;
+      text-decoration: none;
+      transition: all 0.3s ease;
+      box-shadow: 0 0 10px #00c6ff;
+    }
+
+    .telegram-btn:hover {
+      background: linear-gradient(135deg, #0072ff, #00c6ff);
+      transform: scale(1.05);
+      box-shadow: 0 0 20px #00c6ff;
+    }
+
+    footer {
+      margin-top: 40px;
+      font-size: 0.9em;
+      color: #ccc;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Background Video -->
+  <video autoplay muted loop>
+    <source src="bg.mp4" type="video/mp4" />
+    Your browser does not support HTML5 video.
+  </video>
+  <div class="overlay"></div>
+
+  <!-- Content -->
+  <div class="container">
+    <div class="card">
+      <img src="file.png" alt="𝐓𝐇𝐎𝐌𝐀𝐒" class="profile-pic" />
+      <h1>𝐓𝐇𝐎𝐌𝐀𝐒</h1>
+      <p>𝐇𝐈! 𝐈'𝐌 𝐓𝐇𝐎𝐌𝐀𝐒 — 𝐀 𝐋𝐎𝐕𝐄𝐑 𝐎𝐅 𝐒𝐇𝐋𝐄𝐁𝐘 𝐋𝐈𝐌𝐓𝐄𝐃, 𝐎𝐖𝐍 𝐖𝐎𝐑𝐋𝐃, 𝐌𝐀𝐀 𝐏𝐀𝐏𝐀. 𝐈'𝐌 𝐎𝐖𝐍𝐄𝐑 𝐎𝐅 𝐒𝐇𝐄𝐋𝐁𝐘 𝐋𝐈𝐌𝐈𝐓𝐄𝐃</p>
+
+      <div class="info-box">
+        <h2>𝐀𝐁𝐎𝐔𝐓 𝐌𝐄</h2>
+        <ul>
+          <li><strong>𝐂𝐎𝐔𝐍𝐓𝐑𝐘:</strong> 𝐈𝐍𝐃𝐈𝐀</li>
+          <li><strong>𝐒𝐓𝐀𝐓𝐄:</strong> 𝐆𝐔𝐑𝐆𝐀𝐎𝐍 𝐇𝐀𝐑𝐘𝐀𝐍𝐀
+          <li><strong>𝐑𝐄𝐋𝐈𝐆𝐈𝐎𝐍:</strong>𝐇𝐈𝐍𝐃𝐔
+          <li><strong>𝐀𝐆𝐄:</strong> 000</li>
+          <li><strong>𝐒𝐂𝐇𝐎𝐎𝐋:</strong> 𝐏𝐏𝐀𝐃𝐇𝐋𝐎 𝐓𝐔𝐌 𝐁𝐇𝐈</li>
+          <li><strong>𝐇𝐎𝐁𝐁𝐈𝐄𝐒:</strong> 𝐅𝐑𝐈𝐄𝐍𝐃𝐒𝐇𝐈𝐏𝐒, 𝐆𝐀𝐌𝐈𝐍𝐆, 𝐋𝐈𝐌𝐈𝐓𝐀𝐓𝐈𝐎𝐍𝐒</li>
+        </ul>
+      </div>
+
+      <div class="info-box">
+        <h2>𝐒𝐊𝐈𝐋𝐋𝐒 𝐌𝐀𝐓𝐓𝐄𝐑</h2>
+        <ul>
+          <li>𝐀𝐀𝐘𝐄𝐒𝐇𝐀 𝐁𝐄𝐒𝐓𝐔</li>
+          <li>𝐓𝐑𝐈𝐒𝐇𝐀 𝐌𝐎𝐈 𝐃𝐎𝐒𝐓</li>
+          <li>𝐒𝐇𝐈𝐃𝐃 𝐌𝐘 𝐁𝐄𝐒𝐓𝐈𝐄</li>
+          <li>𝐔𝐍𝐈𝐐𝐔𝐄 𝐆𝐈𝐑𝐋</li>
+          <li>𝐀𝐓𝐎𝐌𝐈 𝐃𝐎𝐒𝐓</li>
+        </ul>
+      </div>
+
+      <a href="t.me/THOMAS_LIMITED1" class="telegram-btn" target="_blank">𝐉𝐎𝐈𝐍 𝐌𝐘 𝐓𝐄𝐋𝐄𝐆𝐑𝐀𝐌</a>
+    </div>
+
+    <footer>© 2025 𝐓𝐇𝐎𝐌𝐀𝐒. All rights reserved.</footer>
+  </div>
+
+</body>
+</html>
+
+
+* 𝐌𝐀𝐃𝐄 𝐁𝐘 𝐓𝐇𝐎𝐌𝐀𝐒 𝐎𝐔𝐑 𝐓𝐄𝐋𝐄𝐆𝐑𝐀𝐌 𝐒𝐎𝐉𝐀𝐀𝐎
